@@ -33,6 +33,9 @@ a{color:#F2F0EB}a:hover{color:#C8F55A}
 .ticker{animation:tick 10s cubic-bezier(.7,0,.3,1) infinite}@keyframes tick{0%,20%{transform:translateY(0)}25%,45%{transform:translateY(-26px)}50%,70%{transform:translateY(-52px)}75%,95%{transform:translateY(-78px)}100%{transform:translateY(-104px)}}
 @supports (animation-timeline: scroll()){.progress{animation:grow linear both;animation-timeline:scroll(root)}}@keyframes grow{to{transform:scaleX(1)}}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.menu-btn{display:none}
+@media (max-width:900px){.nav,.hdr-cta{display:none!important}.menu-btn{display:flex!important}}
+@media (max-width:640px){section{padding-left:20px!important;padding-right:20px!important}header{padding:14px 20px!important}h2{font-size:40px!important}.orbit{transform:scale(.78)!important;height:360px!important;margin:-24px 0}.tl{gap:14px!important}.tl-rail{width:40px!important}.tl-rail>div:first-child{width:40px!important;height:40px!important;font-size:18px!important;border-radius:12px!important}.tl-card{padding:20px!important}.flow{padding:18px 14px!important}.fnode{font-size:10px!important;padding:7px 8px!important}.fconn{min-width:8px!important}.cval{white-space:normal!important;word-break:break-all;font-size:16px!important}.crow .arr{display:none}.stat{flex:1 1 40%!important}.stat p:first-child{font-size:44px!important}.rcard{padding:28px!important;gap:28px!important}.rcard>button{width:160px!important;height:206px!important}}
 @keyframes travel{0%{left:0;opacity:0}15%{opacity:1}85%{opacity:1}100%{left:calc(100% - 6px);opacity:0}}
 .crow .arr{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.crow:hover .arr{transform:translate(4px,-4px);color:#C8F55A}
 </style>
@@ -50,8 +53,9 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 #modal.closing>div>div{animation:popOut .25s ease both}
 @keyframes fadeOut{to{opacity:0}}@keyframes popOut{to{opacity:0;transform:translateY(16px) scale(.96)}}
 body.lock{overflow:hidden}
+#mnav[hidden],#modal[hidden]{display:none!important}
 #m-img{height:auto;border-radius:12px;display:block;animation:popIn .5s .08s cubic-bezier(.2,.9,.25,1) both}
-@media (max-width:640px){h2{font-size:40px!important}section{padding-left:20px!important;padding-right:20px!important}header{padding:20px!important}}
+
 </style>
 </head>
 <body>
@@ -61,7 +65,7 @@ body.lock{overflow:hidden}
   <div aria-hidden="true" class="progress" style="position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; background: #C8F55A; transform-origin: 0 50%; transform: scaleX(0)"></div>
   <header style="max-width: 1280px; margin: 0 auto; padding: 18px 40px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
     <a href="#top" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; text-decoration: none; letter-spacing: -0.02em">Sai Prasad<span style="color: #C8F55A">.</span></a>
-    <nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px">
+    <nav class="nav" aria-label="Primary" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px">
       <a href="#work" style="text-decoration: none">Work</a>
       <a href="#experience" style="text-decoration: none">Experience</a>
       <a href="#stack" style="text-decoration: none">Stack</a>
@@ -69,8 +73,15 @@ body.lock{overflow:hidden}
       <a href="#resume" style="text-decoration: none">Resume</a>
       <a href="#contact" style="text-decoration: none">Contact</a>
     </nav>
-    <a href="#contact" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #C8F55A; color: #0E0E10; font-weight: 600; font-size: 15px; text-decoration: none"><span style="width: 8px; height: 8px; border-radius: 50%; background: #0E0E10; animation: blink 1.4s steps(1) infinite"></span>Open to new roles</a>
+    <a class="hdr-cta" href="#contact" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #C8F55A; color: #0E0E10; font-weight: 600; font-size: 15px; text-decoration: none"><span style="width: 8px; height: 8px; border-radius: 50%; background: #0E0E10; animation: blink 1.4s steps(1) infinite"></span>Open to new roles</a>
+    <button type="button" class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false" style="display: none; width: 44px; height: 44px; align-items: center; justify-content: center; border-radius: 12px; border: 1px solid #3A3A40; background: transparent; color: #F2F0EB; cursor: pointer">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
   </header>
+  <nav class="mnav" id="mnav" hidden aria-label="Mobile" style="padding: 4px 20px 24px; display: flex; flex-direction: column; animation: popIn .3s cubic-bezier(.2,.9,.25,1) both">
+      <a href="#work" data-close-menu style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid #26262B; font: 500 22px 'Space Grotesk', sans-serif; text-decoration: none; color: #F2F0EB">Work<span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883">01</span></a><a href="#experience" data-close-menu style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid #26262B; font: 500 22px 'Space Grotesk', sans-serif; text-decoration: none; color: #F2F0EB">Experience<span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883">02</span></a><a href="#stack" data-close-menu style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid #26262B; font: 500 22px 'Space Grotesk', sans-serif; text-decoration: none; color: #F2F0EB">Stack<span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883">03</span></a><a href="#certifications" data-close-menu style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid #26262B; font: 500 22px 'Space Grotesk', sans-serif; text-decoration: none; color: #F2F0EB">Certifications<span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883">04</span></a><a href="#resume" data-close-menu style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid #26262B; font: 500 22px 'Space Grotesk', sans-serif; text-decoration: none; color: #F2F0EB">Resume<span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883">05</span></a><a href="#contact" data-close-menu style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid #26262B; font: 500 22px 'Space Grotesk', sans-serif; text-decoration: none; color: #F2F0EB">Contact<span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883">06</span></a>
+      <a href="mailto:ponnapuvvulasaiprasad@gmail.com" data-close-menu style="margin-top: 20px; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 999px; background: #C8F55A; color: #0E0E10; font-weight: 600; text-decoration: none">Say hello</a>
+    </nav>
   </div>
 
   <section id="top" style="max-width: 1280px; margin: 0 auto; padding: 64px 40px 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
@@ -91,7 +102,7 @@ body.lock{overflow:hidden}
         <a href="#contact" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 28px; border-radius: 999px; border: 1px solid #3A3A40; text-decoration: none; font-weight: 500">Get in touch</a>
       </div>
     </div>
-    <div style="flex: 1 1 380px; height: 440px; position: relative; display: flex; align-items: center; justify-content: center">
+    <div class="orbit" style="flex: 1 1 380px; height: 440px; position: relative; display: flex; align-items: center; justify-content: center">
       <div style="position: absolute; width: 380px; height: 380px; border: 1px dashed #3A3A40; border-radius: 50%; animation: orbit 22s linear infinite">
         <div style="position: absolute; top: -16px; left: 160px; padding: 6px 12px; border-radius: 999px; background: #C8F55A; color: #0E0E10; font: 500 12px 'JetBrains Mono', monospace">LLM</div>
         <div style="position: absolute; bottom: -16px; left: 150px; padding: 6px 12px; border-radius: 999px; background: #8EA8FF; color: #0E0E10; font: 500 12px 'JetBrains Mono', monospace">Vector DB</div>
@@ -106,19 +117,19 @@ body.lock{overflow:hidden}
   </section>
 
   <section aria-label="At a glance" style="max-width: 1280px; margin: 0 auto; padding: 0 40px 72px; display: flex; flex-wrap: wrap; gap: 32px">
-      <div style="flex: 1 1 200px; padding: 28px 0 0; border-top: 1px solid #2A2A30">
+      <div class="stat" style="flex: 1 1 200px; padding: 28px 0 0; border-top: 1px solid #2A2A30">
         <p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; font-weight: 700; letter-spacing: -0.04em; line-height: 1">3+</p>
         <p style="margin: 10px 0 0; color: #A8A6A0; font-size: 15px">Years shipping production backends</p>
       </div>
-      <div style="flex: 1 1 200px; padding: 28px 0 0; border-top: 1px solid #2A2A30">
+      <div class="stat" style="flex: 1 1 200px; padding: 28px 0 0; border-top: 1px solid #2A2A30">
         <p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; font-weight: 700; letter-spacing: -0.04em; line-height: 1">3</p>
         <p style="margin: 10px 0 0; color: #A8A6A0; font-size: 15px">Companies, from trainee to SDE</p>
       </div>
-      <div style="flex: 1 1 200px; padding: 28px 0 0; border-top: 1px solid #2A2A30">
+      <div class="stat" style="flex: 1 1 200px; padding: 28px 0 0; border-top: 1px solid #2A2A30">
         <p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; font-weight: 700; letter-spacing: -0.04em; line-height: 1">6</p>
         <p style="margin: 10px 0 0; color: #A8A6A0; font-size: 15px">Projects across GenAI &amp; backend</p>
       </div>
-      <div style="flex: 1 1 200px; padding: 28px 0 0; border-top: 1px solid #2A2A30">
+      <div class="stat" style="flex: 1 1 200px; padding: 28px 0 0; border-top: 1px solid #2A2A30">
         <p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; font-weight: 700; letter-spacing: -0.04em; line-height: 1">10</p>
         <p style="margin: 10px 0 0; color: #A8A6A0; font-size: 15px">Certifications, incl. Anthropic &amp; IBM</p>
       </div>
@@ -159,7 +170,7 @@ body.lock{overflow:hidden}
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); gap: 24px">
         <article class="lift card" data-kind="ai" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
-          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+          <div class="flow" style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
               <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
               <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#FF7A45">Voice AI</span>
@@ -167,28 +178,28 @@ body.lock{overflow:hidden}
             <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
               
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#FF7A45;color:#0E0E10">Caller</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#FF7A45;color:#0E0E10">Caller</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#FF7A45;animation:travel 2.4s linear 0.6s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FreeSwitch</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FreeSwitch</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#FF7A45;animation:travel 2.4s linear 1.2s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">WS bridge</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">WS bridge</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#FF7A45;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#FF7A45;color:#0E0E10">Voicebot</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#FF7A45;color:#0E0E10">Voicebot</div>
               
             </div>
           </div>
@@ -218,7 +229,7 @@ body.lock{overflow:hidden}
           </div>
         </article>
         <article class="lift card" data-kind="ai" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
-          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+          <div class="flow" style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
               <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
               <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#C8F55A">GenAI</span>
@@ -226,28 +237,28 @@ body.lock{overflow:hidden}
             <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
               
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#C8F55A;color:#0E0E10">Chat UI</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#C8F55A;color:#0E0E10">Chat UI</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#C8F55A;animation:travel 2.4s linear 0.6s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FastAPI</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FastAPI</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#C8F55A;animation:travel 2.4s linear 1.2s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">LangChain</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">LangChain</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#C8F55A;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#C8F55A;color:#0E0E10">ChromaDB</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#C8F55A;color:#0E0E10">ChromaDB</div>
               
             </div>
           </div>
@@ -279,7 +290,7 @@ body.lock{overflow:hidden}
           </div>
         </article>
         <article class="lift card" data-kind="ai" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
-          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+          <div class="flow" style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
               <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
               <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#8EA8FF">AI agent</span>
@@ -287,28 +298,28 @@ body.lock{overflow:hidden}
             <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
               
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#8EA8FF;color:#0E0E10">Question</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#8EA8FF;color:#0E0E10">Question</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#8EA8FF;animation:travel 2.4s linear 0.6s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">CrewAI</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">CrewAI</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#8EA8FF;animation:travel 2.4s linear 1.2s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">SQL</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">SQL</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#8EA8FF;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#8EA8FF;color:#0E0E10">MySQL</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#8EA8FF;color:#0E0E10">MySQL</div>
               
             </div>
           </div>
@@ -342,7 +353,7 @@ body.lock{overflow:hidden}
           </div>
         </article>
         <article class="lift card" data-kind="be" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
-          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+          <div class="flow" style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
               <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
               <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#B9E4D6">Automation</span>
@@ -350,28 +361,28 @@ body.lock{overflow:hidden}
             <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
               
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#B9E4D6;color:#0E0E10">GitLab</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#B9E4D6;color:#0E0E10">GitLab</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#B9E4D6;animation:travel 2.4s linear 0.6s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FastAPI</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FastAPI</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#B9E4D6;animation:travel 2.4s linear 1.2s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">Scheduler</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">Scheduler</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#B9E4D6;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#B9E4D6;color:#0E0E10">Email</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#B9E4D6;color:#0E0E10">Email</div>
               
             </div>
           </div>
@@ -401,7 +412,7 @@ body.lock{overflow:hidden}
           </div>
         </article>
         <article class="lift card" data-kind="be" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
-          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+          <div class="flow" style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
               <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
               <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#E8C9FF">Microservices</span>
@@ -409,28 +420,28 @@ body.lock{overflow:hidden}
             <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
               
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#E8C9FF;color:#0E0E10">Ticketing</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#E8C9FF;color:#0E0E10">Ticketing</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#E8C9FF;animation:travel 2.4s linear 0.6s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FastAPI</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FastAPI</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#E8C9FF;animation:travel 2.4s linear 1.2s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">LangChain</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">LangChain</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#E8C9FF;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#E8C9FF;color:#0E0E10">LLM</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#E8C9FF;color:#0E0E10">LLM</div>
               
             </div>
           </div>
@@ -460,7 +471,7 @@ body.lock{overflow:hidden}
           </div>
         </article>
         <article class="lift card" data-kind="web" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
-          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+          <div class="flow" style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
               <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
               <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#D8D4CB">Full stack</span>
@@ -468,28 +479,28 @@ body.lock{overflow:hidden}
             <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
               
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#D8D4CB;color:#0E0E10">Profiles</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#D8D4CB;color:#0E0E10">Profiles</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#D8D4CB;animation:travel 2.4s linear 0.6s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">Validate</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">Validate</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#D8D4CB;animation:travel 2.4s linear 1.2s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">Sync</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">Sync</div>
               
                 
-                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                  <div aria-hidden="true" class="fconn" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
                     <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#D8D4CB;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
                   </div>
                 
-                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#D8D4CB;color:#0E0E10">Payroll</div>
+                <div class="fnode" style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#D8D4CB;color:#0E0E10">Payroll</div>
               
             </div>
           </div>
@@ -529,12 +540,12 @@ body.lock{overflow:hidden}
       <p style="margin: 0; font: 500 15px 'JetBrains Mono', monospace; color: #A8A6A0">3+ years · 3 companies</p>
     </div>
     <div style="display: flex; flex-direction: column">
-      <div class="rise" style="position: relative; display: flex; gap: 28px; padding-bottom: 28px; animation-delay: 0.0s">
-        <div style="flex: none; width: 56px; display: flex; flex-direction: column; align-items: center">
+      <div class="rise tl" style="position: relative; display: flex; gap: 28px; padding-bottom: 28px; animation-delay: 0.0s">
+        <div class="tl-rail" style="flex: none; width: 56px; display: flex; flex-direction: column; align-items: center">
           <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: #8EA8FF; color: #0E0E10; display: flex; align-items: center; justify-content: center; font: 700 24px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 6px #0E0E10">H</div>
           <div aria-hidden="true" style="flex: 1; width: 2px; margin-top: 8px; background: linear-gradient(#3A3A40, #1A1A1E)"></div>
         </div>
-        <div style="flex: 1; min-width: 0; padding: 28px 32px; border-radius: 24px; background: #141417; border: 1px solid #26262B">
+        <div class="tl-card" style="flex: 1; min-width: 0; padding: 28px 32px; border-radius: 24px; background: #141417; border: 1px solid #26262B">
           <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: start">
             <div>
               <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 500; letter-spacing: -0.02em">Software Engineer I</h3><span style="display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: #1F2A10; color: #C8F55A; font-size: 12px; font-weight: 600"><span style="width: 6px; height: 6px; border-radius: 50%; background: #C8F55A; animation: blink 1.4s steps(1) infinite"></span>Current</span></div>
@@ -546,12 +557,12 @@ body.lock{overflow:hidden}
           <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px"><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Python</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">FastAPI</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">LangChain</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Microservices</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">REST</span></div>
         </div>
       </div>
-      <div class="rise" style="position: relative; display: flex; gap: 28px; padding-bottom: 28px; animation-delay: 0.12s">
-        <div style="flex: none; width: 56px; display: flex; flex-direction: column; align-items: center">
+      <div class="rise tl" style="position: relative; display: flex; gap: 28px; padding-bottom: 28px; animation-delay: 0.12s">
+        <div class="tl-rail" style="flex: none; width: 56px; display: flex; flex-direction: column; align-items: center">
           <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: #FF7A45; color: #0E0E10; display: flex; align-items: center; justify-content: center; font: 700 24px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 6px #0E0E10">D</div>
           <div aria-hidden="true" style="flex: 1; width: 2px; margin-top: 8px; background: linear-gradient(#3A3A40, #1A1A1E)"></div>
         </div>
-        <div style="flex: 1; min-width: 0; padding: 28px 32px; border-radius: 24px; background: #141417; border: 1px solid #26262B">
+        <div class="tl-card" style="flex: 1; min-width: 0; padding: 28px 32px; border-radius: 24px; background: #141417; border: 1px solid #26262B">
           <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: start">
             <div>
               <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 500; letter-spacing: -0.02em">Software Engineer</h3></div>
@@ -563,12 +574,12 @@ body.lock{overflow:hidden}
           <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px"><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">FastAPI</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Flask</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Django</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">ChromaDB</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Redis</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">WebSockets</span></div>
         </div>
       </div>
-      <div class="rise" style="position: relative; display: flex; gap: 28px; padding-bottom: 28px; animation-delay: 0.24s">
-        <div style="flex: none; width: 56px; display: flex; flex-direction: column; align-items: center">
+      <div class="rise tl" style="position: relative; display: flex; gap: 28px; padding-bottom: 28px; animation-delay: 0.24s">
+        <div class="tl-rail" style="flex: none; width: 56px; display: flex; flex-direction: column; align-items: center">
           <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: #B9E4D6; color: #0E0E10; display: flex; align-items: center; justify-content: center; font: 700 24px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 6px #0E0E10">C</div>
           <div aria-hidden="true" style="flex: 1; width: 2px; margin-top: 8px; background: linear-gradient(#3A3A40, #1A1A1E)"></div>
         </div>
-        <div style="flex: 1; min-width: 0; padding: 28px 32px; border-radius: 24px; background: #141417; border: 1px solid #26262B">
+        <div class="tl-card" style="flex: 1; min-width: 0; padding: 28px 32px; border-radius: 24px; background: #141417; border: 1px solid #26262B">
           <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: start">
             <div>
               <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 500; letter-spacing: -0.02em">Trainee Software Engineer</h3></div>
@@ -783,7 +794,7 @@ body.lock{overflow:hidden}
   </section>
 
   <section id="resume" style="max-width: 1280px; margin: 0 auto; padding: 128px 40px 0">
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding: 48px; border-radius: 32px; background: linear-gradient(120deg, #17171B, #141417); border: 1px solid #26262B">
+    <div class="rcard" style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding: 48px; border-radius: 32px; background: linear-gradient(120deg, #17171B, #141417); border: 1px solid #26262B">
       <button type="button" data-action="resume" aria-label="Preview resume" class="thumb" style="position: relative; flex: none; width: 220px; height: 284px; padding: 0; border: 0; border-radius: 14px; overflow: hidden; cursor: zoom-in; background: #fff; transform: rotate(-3deg); box-shadow: 0 30px 60px rgba(0,0,0,.5)">
         <img src="assets/resume-page-1.png" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block">
       </button>
@@ -817,7 +828,7 @@ body.lock{overflow:hidden}
           <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #2A2A30">
             <a class="crow" href="mailto:ponnapuvvulasaiprasad@gmail.com" style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 18px; padding: 22px 0; text-decoration: none; color: #F2F0EB">
               <span aria-hidden="true" style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #1C1C21; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
-              <span style="min-width: 0"><span style="display: block; font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">EMAIL</span><span style="display: block; margin-top: 4px; font-size: 18px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">ponnapuvvulasaiprasad@gmail.com</span></span>
+              <span style="min-width: 0"><span style="display: block; font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">EMAIL</span><span class="cval" style="display: block; margin-top: 4px; font-size: 18px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">ponnapuvvulasaiprasad@gmail.com</span></span>
               <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="margin-left: auto; flex: none"><path d="M7 17L17 7M9 7h8v8"/></svg>
             </a>
             <button type="button" id="copy-email" style="flex: none; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #3A3A40; background: transparent; color: #F2F0EB; font: 500 13px Inter, sans-serif; cursor: pointer">Copy</button>
@@ -832,14 +843,14 @@ body.lock{overflow:hidden}
           <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #2A2A30">
             <a class="crow" target="_blank" rel="noopener" href="https://www.linkedin.com/in/sai-prasad-p-033057244" style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 18px; padding: 22px 0; text-decoration: none; color: #F2F0EB">
               <span aria-hidden="true" style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #1C1C21; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7"/></svg></span>
-              <span style="min-width: 0"><span style="display: block; font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">LINKEDIN</span><span style="display: block; margin-top: 4px; font-size: 18px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">in/sai-prasad-p-033057244</span></span>
+              <span style="min-width: 0"><span style="display: block; font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">LINKEDIN</span><span class="cval" style="display: block; margin-top: 4px; font-size: 18px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">in/sai-prasad-p-033057244</span></span>
               <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="margin-left: auto; flex: none"><path d="M7 17L17 7M9 7h8v8"/></svg>
             </a>
           </div>
           <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #2A2A30">
             <a class="crow" target="_blank" rel="noopener" href="https://github.com/Husky1711" style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 18px; padding: 22px 0; text-decoration: none; color: #F2F0EB">
               <span aria-hidden="true" style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #1C1C21; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span>
-              <span style="min-width: 0"><span style="display: block; font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">GITHUB</span><span style="display: block; margin-top: 4px; font-size: 18px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">github.com/Husky1711</span></span>
+              <span style="min-width: 0"><span style="display: block; font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">GITHUB</span><span class="cval" style="display: block; margin-top: 4px; font-size: 18px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">github.com/Husky1711</span></span>
               <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="margin-left: auto; flex: none"><path d="M7 17L17 7M9 7h8v8"/></svg>
             </a>
           </div>
@@ -918,8 +929,10 @@ $('#copy-email').addEventListener('click',e=>{navigator.clipboard&&navigator.cli
 $$('.lift').forEach(el=>el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')}));
 if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){$$('a[href^="mailto"],a[download],#top a[href="#work"]').forEach(b=>{b.classList.add('mag');b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.25}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')})}
 if(!CSS.supports('animation-timeline','scroll()')){const pb=$('.progress');const up=()=>{const h=document.documentElement;pb.style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight||1))+')'};addEventListener('scroll',up,{passive:true});up()}
+const mb=$('#menu-btn'),mn=$('#mnav');mb.addEventListener('click',()=>{const o=mn.hidden;mn.hidden=!o;mb.setAttribute('aria-expanded',o)});$$('[data-close-menu]').forEach(a=>a.addEventListener('click',()=>{mn.hidden=true;mb.setAttribute('aria-expanded','false')}));
+addEventListener('resize',()=>{if(innerWidth>900){mn.hidden=true;mb.setAttribute('aria-expanded','false')}});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.opacity=1;e.target.style.transform='none';io.unobserve(e.target)}}),{threshold:.12});
-$$('section > *:not(#top)').forEach(el=>{el.style.opacity=0;el.style.transform='translateY(32px)';el.style.transition='opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)';io.observe(el)});
+$$('section:not(#top) > *').forEach(el=>{el.style.opacity=0;el.style.transform='translateY(32px)';el.style.transition='opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)';io.observe(el)});
 </script>
 </body>
 </html>
