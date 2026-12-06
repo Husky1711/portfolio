@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sai Prasad Ponnapuvvula — Backend &amp; GenAI Engineer</title>
+<meta name="description" content="Portfolio of Sai Prasad Ponnapuvvula, Backend & GenAI Engineer in Hyderabad: FastAPI, LangChain, RAG chatbots, SQL agents and real-time voice assistants.">
+<meta property="og:title" content="Sai Prasad Ponnapuvvula — Backend & GenAI Engineer">
+<meta property="og:image" content="assets/profile.png">
+<link rel="icon" href="assets/profile.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+body{margin:0;background:#0E0E10}
+a{color:#F2F0EB}a:hover{color:#C8F55A}
+@keyframes orbit{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.12);opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes wave{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.card-media{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.card:hover .card-media{transform:scale(1.04)}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes popIn{from{opacity:0;transform:translateY(24px) scale(.94)}to{opacity:1;transform:none}}
+.lift{transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s}.lift:hover{transform:translateY(-6px);border-color:#4A4A52}
+.thumb img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}.thumb:hover img{transform:scale(1.06)}
+@keyframes travel{0%{left:0;opacity:0}15%{opacity:1}85%{opacity:1}100%{left:calc(100% - 6px);opacity:0}}
+.crow .arr{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.crow:hover .arr{transform:translate(4px,-4px);color:#C8F55A}
+</style>
+
+<style>
+html{scroll-behavior:smooth}
+.pill{min-height:44px;padding:0 20px;border-radius:999px;font:500 15px Inter,sans-serif;cursor:pointer;background:transparent;color:#F2F0EB;border:1px solid #3A3A40;transition:background .25s,color .25s}
+.pill.on{background:#F2F0EB;color:#0E0E10;border-color:#F2F0EB}
+.card,.cert{transition:opacity .35s,transform .35s}
+.hide{display:none!important}
+#modal.closing>div>button:first-child{animation:fadeOut .25s ease both}
+#modal.closing>div>div{animation:popOut .25s ease both}
+@keyframes fadeOut{to{opacity:0}}@keyframes popOut{to{opacity:0;transform:translateY(16px) scale(.96)}}
+body.lock{overflow:hidden}
+#m-img{height:auto;border-radius:12px;display:block;animation:popIn .5s .08s cubic-bezier(.2,.9,.25,1) both}
+@media (max-width:640px){h2{font-size:40px!important}section{padding-left:20px!important;padding-right:20px!important}header{padding:20px!important}}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #0E0E10; color: #F2F0EB; font-family: Inter, system-ui, sans-serif; overflow: hidden">
+
+  <header style="max-width: 1280px; margin: 0 auto; padding: 28px 40px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+    <a href="#top" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; text-decoration: none; letter-spacing: -0.02em">Sai Prasad<span style="color: #C8F55A">.</span></a>
+    <nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px">
+      <a href="#work" style="text-decoration: none">Work</a>
+      <a href="#experience" style="text-decoration: none">Experience</a>
+      <a href="#stack" style="text-decoration: none">Stack</a>
+      <a href="#certifications" style="text-decoration: none">Certifications</a>
+      <a href="#resume" style="text-decoration: none">Resume</a>
+      <a href="#contact" style="text-decoration: none">Contact</a>
+    </nav>
+    <a href="#contact" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #C8F55A; color: #0E0E10; font-weight: 600; font-size: 15px; text-decoration: none"><span style="width: 8px; height: 8px; border-radius: 50%; background: #0E0E10; animation: blink 1.4s steps(1) infinite"></span>Open to new roles</a>
+  </header>
+
+  <section id="top" style="max-width: 1280px; margin: 0 auto; padding: 64px 40px 96px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+    <div class="rise" style="flex: 999 1 560px; min-width: 0">
+      <p style="margin: 0 0 20px; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #A8A6A0">Backend &amp; GenAI Engineer · Hyderabad, Telangana</p>
+      <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(46px, 6.6vw, 96px); line-height: 0.96; letter-spacing: -0.04em">I build AI agents that <span style="color: #C8F55A">talk, reason</span> and ship.</h1>
+      <p style="margin: 28px 0 0; max-width: 580px; font-size: 19px; line-height: 1.55; color: #C9C7C1">Software Engineer I at HashedIn by Deloitte. 3+ years building AI-driven backends in Python, FastAPI, Flask and Django: LLM chatbots, SQL agents and real-time voice assistants, wired up with LangChain, ChromaDB, WebSockets and role-based access control.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px">
+        <a href="#work" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #F2F0EB; color: #0E0E10; font-weight: 600; text-decoration: none">View selected work</a>
+        <a href="#contact" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 28px; border-radius: 999px; border: 1px solid #3A3A40; text-decoration: none; font-weight: 500">Get in touch</a>
+      </div>
+    </div>
+    <div style="flex: 1 1 380px; height: 440px; position: relative; display: flex; align-items: center; justify-content: center">
+      <div style="position: absolute; width: 380px; height: 380px; border: 1px dashed #3A3A40; border-radius: 50%; animation: orbit 22s linear infinite">
+        <div style="position: absolute; top: -16px; left: 160px; padding: 6px 12px; border-radius: 999px; background: #C8F55A; color: #0E0E10; font: 500 12px 'JetBrains Mono', monospace">LLM</div>
+        <div style="position: absolute; bottom: -16px; left: 150px; padding: 6px 12px; border-radius: 999px; background: #8EA8FF; color: #0E0E10; font: 500 12px 'JetBrains Mono', monospace">Vector DB</div>
+      </div>
+      <div style="position: absolute; width: 250px; height: 250px; border: 1px solid #2A2A30; border-radius: 50%; animation: orbit 12s linear infinite reverse">
+        <div style="position: absolute; top: 108px; left: -24px; padding: 6px 12px; border-radius: 999px; background: #FF7A45; color: #0E0E10; font: 500 12px 'JetBrains Mono', monospace">RAG</div>
+      </div>
+      <div style="width: 220px; height: 220px; border-radius: 50%; padding: 6px; background: #C8F55A; animation: float 5s ease-in-out infinite">
+        <img src="assets/profile.png" alt="Portrait of Sai Prasad Ponnapuvvula" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: 50% 30%; display: block">
+      </div>
+    </div>
+  </section>
+
+  <div aria-hidden="true" style="border-top: 1px solid #26262B; border-bottom: 1px solid #26262B; padding: 22px 0; overflow: hidden; white-space: nowrap">
+    <div style="display: inline-flex; gap: 48px; animation: marquee 30s linear infinite; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 500; color: #6E6C68">
+      <span>Agentic AI</span><span style="color: #C8F55A">✦</span><span>RAG pipelines</span><span style="color: #C8F55A">✦</span><span>Voice assistants</span><span style="color: #C8F55A">✦</span><span>SQL agents</span><span style="color: #C8F55A">✦</span><span>WebSocket streaming</span><span style="color: #C8F55A">✦</span><span>Microservices</span><span style="color: #C8F55A">✦</span>
+      <span>Agentic AI</span><span style="color: #C8F55A">✦</span><span>RAG pipelines</span><span style="color: #C8F55A">✦</span><span>Voice assistants</span><span style="color: #C8F55A">✦</span><span>SQL agents</span><span style="color: #C8F55A">✦</span><span>WebSocket streaming</span><span style="color: #C8F55A">✦</span><span>Microservices</span><span style="color: #C8F55A">✦</span>
+    </div>
+  </div>
+
+
+  <section aria-labelledby="worked-h" style="max-width: 1280px; margin: 0 auto; padding: 72px 40px 0">
+    <p id="worked-h" style="margin: 0 0 20px; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #A8A6A0">Where I've worked</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px">
+      <div style="flex: 1 1 260px; display: flex; align-items: center; gap: 16px; padding: 20px 24px; border-radius: 20px; border: 1px solid #26262B; background: #141417">
+        <div aria-hidden="true" style="width: 52px; height: 52px; flex: none; border-radius: 14px; background: #8EA8FF; color: #0E0E10; display: flex; align-items: center; justify-content: center; font: 700 24px 'Space Grotesk', sans-serif">H</div>
+        <div><p style="margin: 0; font: 500 20px 'Space Grotesk', sans-serif">HashedIn</p><p style="margin: 2px 0 0; color: #A8A6A0; font-size: 14px">by Deloitte</p></div>
+      </div>
+      <div style="flex: 1 1 260px; display: flex; align-items: center; gap: 16px; padding: 20px 24px; border-radius: 20px; border: 1px solid #26262B; background: #141417">
+        <div aria-hidden="true" style="width: 52px; height: 52px; flex: none; border-radius: 14px; background: #FF7A45; color: #0E0E10; display: flex; align-items: center; justify-content: center; font: 700 24px 'Space Grotesk', sans-serif">D</div>
+        <div><p style="margin: 0; font: 500 20px 'Space Grotesk', sans-serif">Deepija Telecom</p><p style="margin: 2px 0 0; color: #A8A6A0; font-size: 14px">Pvt Ltd</p></div>
+      </div>
+      <div style="flex: 1 1 260px; display: flex; align-items: center; gap: 16px; padding: 20px 24px; border-radius: 20px; border: 1px solid #26262B; background: #141417">
+        <div aria-hidden="true" style="width: 52px; height: 52px; flex: none; border-radius: 14px; background: #B9E4D6; color: #0E0E10; display: flex; align-items: center; justify-content: center; font: 700 24px 'Space Grotesk', sans-serif">C</div>
+        <div><p style="margin: 0; font: 500 20px 'Space Grotesk', sans-serif">CEIPAL</p><p style="margin: 2px 0 0; color: #A8A6A0; font-size: 14px">Software Pvt Ltd</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="max-width: 1280px; margin: 0 auto; padding: 112px 40px 0">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 40px">
+      <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; letter-spacing: -0.03em; line-height: 1">Selected work</h2>
+      <div role="group" aria-label="Filter projects" style="display: flex; flex-wrap: wrap; gap: 8px">
+        <button type="button" class="pill on" data-group="proj" data-val="all" aria-pressed="true">All</button><button type="button" class="pill" data-group="proj" data-val="ai" aria-pressed="false">GenAI</button><button type="button" class="pill" data-group="proj" data-val="be" aria-pressed="false">Backend</button><button type="button" class="pill" data-group="proj" data-val="web" aria-pressed="false">Full stack</button>
+      </div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); gap: 24px">
+        <article class="lift card" data-kind="ai" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
+              <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
+              <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#FF7A45">Voice AI</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
+              
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#FF7A45;color:#0E0E10">Caller</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#FF7A45;animation:travel 2.4s linear 0.6s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FreeSwitch</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#FF7A45;animation:travel 2.4s linear 1.2s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">WS bridge</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#FF7A45;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#FF7A45;color:#0E0E10">Voicebot</div>
+              
+            </div>
+          </div>
+          <div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #A8A6A0; letter-spacing: .06em">DEEPIJA TELECOM · 2024–2025</p>
+            <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1">Real-time AI voicebot bridge</h3>
+            <p style="margin: 0; color: #C9C7C1; font-size: 16px; line-height: 1.55">Put AI voicebots directly into live phone calls, so callers talk to a bot in real time.</p>
+            <ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#FF7A45"></span><span>JWT-secured WebSocket audio stream bridge written in Python</span></li>
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#FF7A45"></span><span>Connects FreeSwitch telephony to third-party AI voicebots in-call</span></li>
+              
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px">
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Python</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">WebSockets</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">JWT</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">FreeSwitch</span>
+              
+            </div>
+            
+          </div>
+        </article>
+        <article class="lift card" data-kind="ai" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
+              <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
+              <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#C8F55A">GenAI</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
+              
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#C8F55A;color:#0E0E10">Chat UI</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#C8F55A;animation:travel 2.4s linear 0.6s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FastAPI</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#C8F55A;animation:travel 2.4s linear 1.2s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">LangChain</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#C8F55A;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#C8F55A;color:#0E0E10">ChromaDB</div>
+              
+            </div>
+          </div>
+          <div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #A8A6A0; letter-spacing: .06em">DEEPIJA TELECOM · 2024–2025</p>
+            <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1">GenAI chatbot platform</h3>
+            <p style="margin: 0; color: #C9C7C1; font-size: 16px; line-height: 1.55">The complete backend behind a customer-facing chatbot UI, tailored with sales and support teams.</p>
+            <ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#C8F55A"></span><span>Conversation-based billing system</span></li>
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#C8F55A"></span><span>User management with role-based access control</span></li>
+              
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px">
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">FastAPI</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">LangChain</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">ChromaDB</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Redis</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">MySQL</span>
+              
+            </div>
+            
+          </div>
+        </article>
+        <article class="lift card" data-kind="ai" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
+              <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
+              <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#8EA8FF">AI agent</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
+              
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#8EA8FF;color:#0E0E10">Question</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#8EA8FF;animation:travel 2.4s linear 0.6s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">CrewAI</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#8EA8FF;animation:travel 2.4s linear 1.2s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">SQL</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#8EA8FF;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#8EA8FF;color:#0E0E10">MySQL</div>
+              
+            </div>
+          </div>
+          <div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #A8A6A0; letter-spacing: .06em">PERSONAL PROJECT</p>
+            <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1">Enterprise Data Access Agent</h3>
+            <p style="margin: 0; color: #C9C7C1; font-size: 16px; line-height: 1.55">Ask a database a question in plain English and get the answer — no SQL needed.</p>
+            <ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#8EA8FF"></span><span>LangChain + CrewAI agents turn natural language into SQL</span></li>
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#8EA8FF"></span><span>Secure Flask/FastAPI backend with JWT and a chat-style frontend</span></li>
+              
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px">
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">CrewAI</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">LangChain</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">FastAPI</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Flask</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">MySQL</span>
+              
+            </div>
+            
+              <a target="_blank" rel="noopener" href="https://github.com/Husky1711/sql-ai-agent" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; align-self: flex-start; color: #C8F55A; font-weight: 600; font-size: 15px; text-decoration: none">View code on GitHub <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            
+          </div>
+        </article>
+        <article class="lift card" data-kind="be" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
+              <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
+              <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#B9E4D6">Automation</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
+              
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#B9E4D6;color:#0E0E10">GitLab</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#B9E4D6;animation:travel 2.4s linear 0.6s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FastAPI</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#B9E4D6;animation:travel 2.4s linear 1.2s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">Scheduler</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#B9E4D6;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#B9E4D6;color:#0E0E10">Email</div>
+              
+            </div>
+          </div>
+          <div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #A8A6A0; letter-spacing: .06em">DEEPIJA TELECOM · 2024–2025</p>
+            <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1">GitLab AI Toolkit</h3>
+            <p style="margin: 0; color: #C9C7C1; font-size: 16px; line-height: 1.55">One place to manage and track GitLab issues, with nobody missing an update.</p>
+            <ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#B9E4D6"></span><span>REST APIs with real-time tracking of open and closed issues</span></li>
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#B9E4D6"></span><span>Scheduler sends email alerts on creation, comments and closure</span></li>
+              
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px">
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">FastAPI</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">GitLab API</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Scheduler</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">MySQL</span>
+              
+            </div>
+            
+          </div>
+        </article>
+        <article class="lift card" data-kind="be" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
+              <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
+              <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#E8C9FF">Microservices</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
+              
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#E8C9FF;color:#0E0E10">Ticketing</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#E8C9FF;animation:travel 2.4s linear 0.6s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">FastAPI</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#E8C9FF;animation:travel 2.4s linear 1.2s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">LangChain</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#E8C9FF;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#E8C9FF;color:#0E0E10">LLM</div>
+              
+            </div>
+          </div>
+          <div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #A8A6A0; letter-spacing: .06em">HASHEDIN BY DELOITTE · 2025–NOW</p>
+            <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1">AI workflow microservices</h3>
+            <p style="margin: 0; color: #C9C7C1; font-size: 16px; line-height: 1.55">Production FastAPI services that bring LLM reasoning into internal chatbot and ticketing tools.</p>
+            <ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#E8C9FF"></span><span>Context-aware query handling with LangChain</span></li>
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#E8C9FF"></span><span>Reusable components for AI workflow orchestration</span></li>
+              
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px">
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Python</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">FastAPI</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">LangChain</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">REST</span>
+              
+            </div>
+            
+          </div>
+        </article>
+        <article class="lift card" data-kind="web" style="display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <div style="position: relative; padding: 28px 24px; background-color: #0F0F12; background-image: radial-gradient(#26262B 1px, transparent 1px); background-size: 18px 18px; border-bottom: 1px solid #26262B">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px">
+              <span style="font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">ARCHITECTURE</span>
+              <span style="padding:6px 12px;border-radius:999px;font:600 12px Inter,sans-serif;color:#0E0E10;background:#D8D4CB">Full stack</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0; overflow-x: auto; padding-bottom: 4px">
+              
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#D8D4CB;color:#0E0E10">Profiles</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#D8D4CB;animation:travel 2.4s linear 0.6s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">Validate</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#D8D4CB;animation:travel 2.4s linear 1.2s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#1C1C21;color:#F2F0EB;border:1px solid #34343B">Sync</div>
+              
+                
+                  <div aria-hidden="true" style="position: relative; flex: 1 1 16px; min-width: 14px; height: 2px; background: repeating-linear-gradient(90deg, #3A3A40 0 6px, transparent 6px 10px)">
+                    <span style="position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#D8D4CB;animation:travel 2.4s linear 1.7999999999999998s infinite"></span>
+                  </div>
+                
+                <div style="flex:none;padding:10px 12px;border-radius:12px;font:500 12px 'JetBrains Mono',monospace;white-space:nowrap;background:#D8D4CB;color:#0E0E10">Payroll</div>
+              
+            </div>
+          </div>
+          <div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #A8A6A0; letter-spacing: .06em">CEIPAL · 2023</p>
+            <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1">Paydata payroll module</h3>
+            <p style="margin: 0; color: #C9C7C1; font-size: 16px; line-height: 1.55">The payroll module of the CEIPAL Workforce app, built for compliance and accuracy.</p>
+            <ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#D8D4CB"></span><span>Data validation and sync between employee profiles and payroll</span></li>
+              
+                <li style="display: flex; gap: 10px; color: #A8A6A0; font-size: 15px; line-height: 1.5"><span aria-hidden="true" style="flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:#D8D4CB"></span><span>Shipped with QA, UX/UI and product teams in sprints</span></li>
+              
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px">
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Flask</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Django</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">MySQL</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">jQuery</span>
+              
+                <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">AJAX</span>
+              
+            </div>
+            
+          </div>
+        </article>
+    </div>
+  </section>
+
+  <section id="experience" style="max-width: 1280px; margin: 0 auto; padding: 128px 40px 0">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 40px">
+      <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; letter-spacing: -0.03em; line-height: 1">Experience</h2>
+      <p style="margin: 0; font: 500 15px 'JetBrains Mono', monospace; color: #A8A6A0">3+ years · 3 companies</p>
+    </div>
+    <div style="display: flex; flex-direction: column">
+      <div class="rise" style="position: relative; display: flex; gap: 28px; padding-bottom: 28px; animation-delay: 0.0s">
+        <div style="flex: none; width: 56px; display: flex; flex-direction: column; align-items: center">
+          <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: #8EA8FF; color: #0E0E10; display: flex; align-items: center; justify-content: center; font: 700 24px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 6px #0E0E10">H</div>
+          <div aria-hidden="true" style="flex: 1; width: 2px; margin-top: 8px; background: linear-gradient(#3A3A40, #1A1A1E)"></div>
+        </div>
+        <div style="flex: 1; min-width: 0; padding: 28px 32px; border-radius: 24px; background: #141417; border: 1px solid #26262B">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: start">
+            <div>
+              <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 500; letter-spacing: -0.02em">Software Engineer I</h3><span style="display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: #1F2A10; color: #C8F55A; font-size: 12px; font-weight: 600"><span style="width: 6px; height: 6px; border-radius: 50%; background: #C8F55A; animation: blink 1.4s steps(1) infinite"></span>Current</span></div>
+              <p style="margin: 6px 0 0; color: #C9C7C1; font-size: 16px">HashedIn by Deloitte · Hyderabad</p>
+            </div>
+            <p style="margin: 0; font: 500 14px 'JetBrains Mono', monospace; color: #C8F55A">Dec 2025 — Present</p>
+          </div>
+          <ul style="margin: 20px 0 0; padding-left: 20px; color: #A8A6A0; line-height: 1.55; font-size: 15px"><li style="margin: 0 0 8px">FastAPI microservices for AI-driven applications</li><li style="margin: 0 0 8px">LLMs integrated through LangChain for context-aware query handling</li><li style="margin: 0 0 8px">End-to-end AI integration with internal chatbot and ticketing platforms</li><li style="margin: 0 0 8px">Reusable components for AI workflow orchestration across services</li></ul>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px"><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Python</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">FastAPI</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">LangChain</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Microservices</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">REST</span></div>
+        </div>
+      </div>
+      <div class="rise" style="position: relative; display: flex; gap: 28px; padding-bottom: 28px; animation-delay: 0.12s">
+        <div style="flex: none; width: 56px; display: flex; flex-direction: column; align-items: center">
+          <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: #FF7A45; color: #0E0E10; display: flex; align-items: center; justify-content: center; font: 700 24px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 6px #0E0E10">D</div>
+          <div aria-hidden="true" style="flex: 1; width: 2px; margin-top: 8px; background: linear-gradient(#3A3A40, #1A1A1E)"></div>
+        </div>
+        <div style="flex: 1; min-width: 0; padding: 28px 32px; border-radius: 24px; background: #141417; border: 1px solid #26262B">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: start">
+            <div>
+              <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 500; letter-spacing: -0.02em">Software Engineer</h3></div>
+              <p style="margin: 6px 0 0; color: #C9C7C1; font-size: 16px">Deepija Telecom Pvt Ltd · Hyderabad</p>
+            </div>
+            <p style="margin: 0; font: 500 14px 'JetBrains Mono', monospace; color: #C8F55A">Jan 2024 — Dec 2025</p>
+          </div>
+          <ul style="margin: 20px 0 0; padding-left: 20px; color: #A8A6A0; line-height: 1.55; font-size: 15px"><li style="margin: 0 0 8px">GitLab AI Toolkit: real-time issue tracking with scheduled email alerts</li><li style="margin: 0 0 8px">GenAI chatbot backend with conversation-based billing and RBAC</li><li style="margin: 0 0 8px">JWT-secured WebSocket audio bridge from FreeSwitch to AI voicebots</li><li style="margin: 0 0 8px">AI workflows automating documentation, tracking and analytics</li></ul>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px"><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">FastAPI</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Flask</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Django</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">ChromaDB</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Redis</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">WebSockets</span></div>
+        </div>
+      </div>
+      <div class="rise" style="position: relative; display: flex; gap: 28px; padding-bottom: 28px; animation-delay: 0.24s">
+        <div style="flex: none; width: 56px; display: flex; flex-direction: column; align-items: center">
+          <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: #B9E4D6; color: #0E0E10; display: flex; align-items: center; justify-content: center; font: 700 24px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 6px #0E0E10">C</div>
+          <div aria-hidden="true" style="flex: 1; width: 2px; margin-top: 8px; background: linear-gradient(#3A3A40, #1A1A1E)"></div>
+        </div>
+        <div style="flex: 1; min-width: 0; padding: 28px 32px; border-radius: 24px; background: #141417; border: 1px solid #26262B">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: start">
+            <div>
+              <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 500; letter-spacing: -0.02em">Trainee Software Engineer</h3></div>
+              <p style="margin: 6px 0 0; color: #C9C7C1; font-size: 16px">CEIPAL Software Pvt Ltd · Hyderabad</p>
+            </div>
+            <p style="margin: 0; font: 500 14px 'JetBrains Mono', monospace; color: #C8F55A">Mar 2023 — Nov 2023</p>
+          </div>
+          <ul style="margin: 20px 0 0; padding-left: 20px; color: #A8A6A0; line-height: 1.55; font-size: 15px"><li style="margin: 0 0 8px">Paydata payroll module for the CEIPAL Workforce app</li><li style="margin: 0 0 8px">Data validation and sync between employee profiles and payroll</li><li style="margin: 0 0 8px">Worked alongside QA, UX/UI and product teams in sprints</li></ul>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px"><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Flask</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">Django</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">MySQL</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">jQuery</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #3A3A40; font: 400 12px 'JetBrains Mono', monospace; color: #C9C7C1">AJAX</span></div>
+        </div>
+      </div>
+    </div>
+    <h2 style="margin: 72px 0 32px; font-family: 'Space Grotesk', sans-serif; font-size: 40px; letter-spacing: -0.03em; line-height: 1">Education</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; padding: 36px 40px; border-radius: 28px; background: linear-gradient(120deg, #17171B, #1C1F14); border: 1px solid #2E3320">
+      <div aria-hidden="true" style="width: 72px; height: 72px; flex: none; border-radius: 20px; background: #C8F55A; color: #0E0E10; display: flex; align-items: center; justify-content: center">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>
+      </div>
+      <div style="flex: 1 1 360px; min-width: 0">
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500">BSc Computer Science</h3>
+        <p style="margin: 8px 0 0; color: #C9C7C1; font-size: 16px">RK Degree College · Andhra University · Vizianagaram, Andhra Pradesh</p>
+      </div>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap">
+        <div style="padding: 14px 22px; border-radius: 18px; background: #0E0E10; border: 1px solid #2E2E35; text-align: center"><p style="margin: 0; font: 700 28px 'Space Grotesk', sans-serif; color: #C8F55A">8.0</p><p style="margin: 2px 0 0; color: #A8A6A0; font-size: 13px">CGPA</p></div>
+        <div style="padding: 14px 22px; border-radius: 18px; background: #0E0E10; border: 1px solid #2E2E35; text-align: center"><p style="margin: 0; font: 700 28px 'Space Grotesk', sans-serif">2021</p><p style="margin: 2px 0 0; color: #A8A6A0; font-size: 13px">Graduated</p></div>
+      </div>
+    </div>
+    <p style="margin: 20px 0 0; color: #A8A6A0; font-size: 15px">Languages · English, Hindi, Telugu</p>
+  </section>
+
+  <section id="stack" style="max-width: 1280px; margin: 0 auto; padding: 128px 40px 0">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 40px">
+      <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; letter-spacing: -0.03em; line-height: 1">Tech stack</h2>
+      <p style="margin: 0; color: #A8A6A0; font-size: 16px">What I build with, every day</p>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px">
+      <div class="lift" style="flex: 1 1 340px; padding: 32px; border-radius: 28px; background: linear-gradient(160deg,#1C2210,#141417 60%); border: 1px solid #26262B; display: flex; flex-direction: column; gap: 24px; min-height: 220px">
+        <div style="display: flex; justify-content: space-between; align-items: start">
+          <div aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #0E0E10; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <p style="margin: 0; font: 500 13px 'JetBrains Mono', monospace; color: #8A8883">01</p>
+        </div>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: -0.02em">GenAI &amp; Agents</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto"><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">LangChain</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">CrewAI</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">RAG</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">LLMs</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Agentic AI</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Prompt engineering</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Claude Code</span></div>
+      </div>
+      <div class="lift" style="flex: 1 1 340px; padding: 32px; border-radius: 28px; background: #141417; border: 1px solid #26262B; display: flex; flex-direction: column; gap: 24px; min-height: 220px">
+        <div style="display: flex; justify-content: space-between; align-items: start">
+          <div aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #0E0E10; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+          <p style="margin: 0; font: 500 13px 'JetBrains Mono', monospace; color: #8A8883">02</p>
+        </div>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: -0.02em">Backend &amp; APIs</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto"><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Python</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">FastAPI</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Flask</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Django REST</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">WebSockets</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">JWT</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Microservices</span></div>
+      </div>
+      <div class="lift" style="flex: 1 1 340px; padding: 32px; border-radius: 28px; background: #141417; border: 1px solid #26262B; display: flex; flex-direction: column; gap: 24px; min-height: 220px">
+        <div style="display: flex; justify-content: space-between; align-items: start">
+          <div aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #0E0E10; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
+          <p style="margin: 0; font: 500 13px 'JetBrains Mono', monospace; color: #8A8883">03</p>
+        </div>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: -0.02em">Data &amp; Infra</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto"><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">MySQL</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">ChromaDB</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Vector DBs</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Redis</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">FreeSwitch</span></div>
+      </div>
+      <div class="lift" style="flex: 1 1 340px; padding: 32px; border-radius: 28px; background: #141417; border: 1px solid #26262B; display: flex; flex-direction: column; gap: 24px; min-height: 220px">
+        <div style="display: flex; justify-content: space-between; align-items: start">
+          <div aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #0E0E10; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12"/></svg></div>
+          <p style="margin: 0; font: 500 13px 'JetBrains Mono', monospace; color: #8A8883">04</p>
+        </div>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: -0.02em">Frontend</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto"><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">JavaScript</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">HTML</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">CSS</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Bootstrap</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">jQuery</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">AJAX</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Angular</span></div>
+      </div>
+      <div class="lift" style="flex: 1 1 340px; padding: 32px; border-radius: 28px; background: linear-gradient(160deg,#141A26,#141417 60%); border: 1px solid #26262B; display: flex; flex-direction: column; gap: 24px; min-height: 220px">
+        <div style="display: flex; justify-content: space-between; align-items: start">
+          <div aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #0E0E10; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 0115.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 01-15.5 6.2L3 16M3 21v-5h5"/></svg></div>
+          <p style="margin: 0; font: 500 13px 'JetBrains Mono', monospace; color: #8A8883">05</p>
+        </div>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 500; letter-spacing: -0.02em">DevOps &amp; Tools</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto"><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Docker</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">GitHub Actions</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">AWS (basics)</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">GitLab</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Jira</span><span style="padding: 8px 14px; border-radius: 999px; background: #0E0E10; border: 1px solid #2E2E35; font: 400 13px 'JetBrains Mono', monospace; color: #E4E2DC">Linux</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications" style="max-width: 1280px; margin: 0 auto; padding: 128px 40px 0">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 40px">
+      <div>
+        <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; letter-spacing: -0.03em; line-height: 1">Certifications</h2>
+        <p style="margin: 14px 0 0; color: #A8A6A0; font-size: 16px">10 credentials · click any card to preview</p>
+      </div>
+      <div role="group" aria-label="Filter certifications" style="display: flex; flex-wrap: wrap; gap: 8px">
+        <button type="button" class="pill on" data-group="cert" data-val="all" aria-pressed="true">All</button><button type="button" class="pill" data-group="cert" data-val="anthropic" aria-pressed="false">Anthropic</button><button type="button" class="pill" data-group="cert" data-val="ibm" aria-pressed="false">IBM</button><button type="button" class="pill" data-group="cert" data-val="hr" aria-pressed="false">HackerRank</button>
+      </div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 20px">
+      
+        <div class="lift cert" data-group="anthropic" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <button type="button" class="thumb" data-cert="0" aria-label="Preview Claude Certified Developer — Foundations" style="position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:radial-gradient(circle at 50% 45%,#2A2018,#0E0E10 70%)">
+            <img src="assets/badge-developer.png" alt="" style="width:62%;height:82%;object-fit:contain;display:block;margin:auto;padding-top:6%">
+            <span style="position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: rgba(14,14,16,.85); color: #F2F0EB; font: 500 12px Inter, sans-serif"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Preview</span>
+          </button>
+          <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #C8F55A; letter-spacing: .04em">Anthropic · Oct 2026</p>
+            <h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35">Claude Certified Developer — Foundations</h3>
+            <a target="_blank" rel="noopener" href="https://www.credly.com/badges/ebfe47a4-294c-4d07-b960-90fc9012056b" style="margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #C9C7C1; font-size: 14px; font-weight: 500; text-decoration: none">Verify credential <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      
+        <div class="lift cert" data-group="anthropic" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <button type="button" class="thumb" data-cert="1" aria-label="Preview Claude Certified Associate — Foundations" style="position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:radial-gradient(circle at 50% 45%,#2A2018,#0E0E10 70%)">
+            <img src="assets/badge-associate.png" alt="" style="width:62%;height:82%;object-fit:contain;display:block;margin:auto;padding-top:6%">
+            <span style="position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: rgba(14,14,16,.85); color: #F2F0EB; font: 500 12px Inter, sans-serif"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Preview</span>
+          </button>
+          <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #C8F55A; letter-spacing: .04em">Anthropic · Sep 2026</p>
+            <h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35">Claude Certified Associate — Foundations</h3>
+            <a target="_blank" rel="noopener" href="https://www.credly.com/badges/92b9a383-5b25-4087-a515-21b014baf707" style="margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #C9C7C1; font-size: 14px; font-weight: 500; text-decoration: none">Verify credential <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      
+        <div class="lift cert" data-group="anthropic" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <button type="button" class="thumb" data-cert="2" aria-label="Preview Claude 101" style="position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:#F4F3EF">
+            <img src="assets/cert-claude101.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">
+            <span style="position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: rgba(14,14,16,.85); color: #F2F0EB; font: 500 12px Inter, sans-serif"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Preview</span>
+          </button>
+          <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #C8F55A; letter-spacing: .04em">Anthropic Academy · Jun 2026</p>
+            <h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35">Claude 101</h3>
+            <a target="_blank" rel="noopener" href="https://verify.skilljar.com/c/7ic2cordrd6x" style="margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #C9C7C1; font-size: 14px; font-weight: 500; text-decoration: none">Verify credential <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      
+        <div class="lift cert" data-group="anthropic" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <button type="button" class="thumb" data-cert="3" aria-label="Preview AI Fluency: Framework &amp; Foundations" style="position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:#F4F3EF">
+            <img src="assets/cert-aifluency.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">
+            <span style="position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: rgba(14,14,16,.85); color: #F2F0EB; font: 500 12px Inter, sans-serif"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Preview</span>
+          </button>
+          <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #C8F55A; letter-spacing: .04em">Anthropic Academy · Jun 2026</p>
+            <h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35">AI Fluency: Framework &amp; Foundations</h3>
+            <a target="_blank" rel="noopener" href="https://verify.skilljar.com/c/cahvk4gumsfa" style="margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #C9C7C1; font-size: 14px; font-weight: 500; text-decoration: none">Verify credential <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      
+        <div class="lift cert" data-group="ibm" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <button type="button" class="thumb" data-cert="4" aria-label="Preview Build Multimodal Generative AI Applications" style="position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:#F4F3EF">
+            <img src="assets/cert-multimodal.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">
+            <span style="position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: rgba(14,14,16,.85); color: #F2F0EB; font: 500 12px Inter, sans-serif"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Preview</span>
+          </button>
+          <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #C8F55A; letter-spacing: .04em">IBM · Coursera · Oct 2025</p>
+            <h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35">Build Multimodal Generative AI Applications</h3>
+            <a target="_blank" rel="noopener" href="https://coursera.org/verify/GO8QU67LI6IZ" style="margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #C9C7C1; font-size: 14px; font-weight: 500; text-decoration: none">Verify credential <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      
+        <div class="lift cert" data-group="ibm" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <button type="button" class="thumb" data-cert="5" aria-label="Preview Advanced RAG with Vector Databases and Retrievers" style="position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:#F4F3EF">
+            <img src="assets/cert-advrag.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">
+            <span style="position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: rgba(14,14,16,.85); color: #F2F0EB; font: 500 12px Inter, sans-serif"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Preview</span>
+          </button>
+          <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #C8F55A; letter-spacing: .04em">IBM · Coursera · Oct 2025</p>
+            <h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35">Advanced RAG with Vector Databases and Retrievers</h3>
+            <a target="_blank" rel="noopener" href="https://coursera.org/verify/Q2YIS2K1PXLM" style="margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #C9C7C1; font-size: 14px; font-weight: 500; text-decoration: none">Verify credential <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      
+        <div class="lift cert" data-group="ibm" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <button type="button" class="thumb" data-cert="6" aria-label="Preview Vector Databases for RAG: An Introduction" style="position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:#F4F3EF">
+            <img src="assets/cert-vecdb.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">
+            <span style="position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: rgba(14,14,16,.85); color: #F2F0EB; font: 500 12px Inter, sans-serif"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Preview</span>
+          </button>
+          <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #C8F55A; letter-spacing: .04em">IBM · Coursera · Oct 2025</p>
+            <h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35">Vector Databases for RAG: An Introduction</h3>
+            <a target="_blank" rel="noopener" href="https://coursera.org/verify/J01LA1W0XVPU" style="margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #C9C7C1; font-size: 14px; font-weight: 500; text-decoration: none">Verify credential <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      
+        <div class="lift cert" data-group="ibm" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <button type="button" class="thumb" data-cert="7" aria-label="Preview Build RAG Applications: Get Started" style="position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:#F4F3EF">
+            <img src="assets/cert-buildrag.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">
+            <span style="position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: rgba(14,14,16,.85); color: #F2F0EB; font: 500 12px Inter, sans-serif"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Preview</span>
+          </button>
+          <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #C8F55A; letter-spacing: .04em">IBM · Coursera · Oct 2025</p>
+            <h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35">Build RAG Applications: Get Started</h3>
+            <a target="_blank" rel="noopener" href="https://coursera.org/verify/HWUBEHQQPIB5" style="margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #C9C7C1; font-size: 14px; font-weight: 500; text-decoration: none">Verify credential <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      
+        <div class="lift cert" data-group="ibm" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <button type="button" class="thumb" data-cert="8" aria-label="Preview Develop Generative AI Applications: Get Started" style="position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:#F4F3EF">
+            <img src="assets/cert-genai.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">
+            <span style="position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: rgba(14,14,16,.85); color: #F2F0EB; font: 500 12px Inter, sans-serif"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Preview</span>
+          </button>
+          <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #C8F55A; letter-spacing: .04em">IBM · Coursera · Oct 2025</p>
+            <h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35">Develop Generative AI Applications: Get Started</h3>
+            <a target="_blank" rel="noopener" href="https://coursera.org/verify/ZJ83F81XPPO3" style="margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #C9C7C1; font-size: 14px; font-weight: 500; text-decoration: none">Verify credential <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      
+        <div class="lift cert" data-group="hr" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #141417; border: 1px solid #26262B">
+          <button type="button" class="thumb" data-cert="9" aria-label="Preview Angular (Basic)" style="position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:#F4F3EF">
+            <img src="assets/cert-angular.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">
+            <span style="position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; background: rgba(14,14,16,.85); color: #F2F0EB; font: 500 12px Inter, sans-serif"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Preview</span>
+          </button>
+          <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #C8F55A; letter-spacing: .04em">HackerRank · Feb 2024</p>
+            <h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.35">Angular (Basic)</h3>
+            <a target="_blank" rel="noopener" href="https://www.hackerrank.com/certificates/5d6577a8a086" style="margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #C9C7C1; font-size: 14px; font-weight: 500; text-decoration: none">Verify credential <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      
+    </div>
+  </section>
+
+  <section id="resume" style="max-width: 1280px; margin: 0 auto; padding: 128px 40px 0">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding: 48px; border-radius: 32px; background: linear-gradient(120deg, #17171B, #141417); border: 1px solid #26262B">
+      <button type="button" data-action="resume" aria-label="Preview resume" class="thumb" style="position: relative; flex: none; width: 220px; height: 284px; padding: 0; border: 0; border-radius: 14px; overflow: hidden; cursor: zoom-in; background: #fff; transform: rotate(-3deg); box-shadow: 0 30px 60px rgba(0,0,0,.5)">
+        <img src="assets/resume-page-1.png" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block">
+      </button>
+      <div style="flex: 1 1 360px; min-width: 0">
+        <p style="margin: 0; font: 500 13px 'JetBrains Mono', monospace; color: #C8F55A">PDF · 2 pages · Updated Sep 2026</p>
+        <h2 style="margin: 14px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 48px; letter-spacing: -0.03em; line-height: 1">My resume</h2>
+        <p style="margin: 16px 0 0; max-width: 520px; color: #A8A6A0; font-size: 17px; line-height: 1.55">Everything on one page: experience, projects, skills and education. Preview it here or download a copy.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px">
+          <button type="button" data-action="resume" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 999px; border: 1px solid #3A3A40; background: transparent; color: #F2F0EB; font: 500 16px Inter, sans-serif; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button>
+          <a href="assets/Sai_Prasad_Ponnapuvvula_Resume.pdf" download="Sai_Prasad_Ponnapuvvula_Resume.pdf" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 999px; background: #C8F55A; color: #0E0E10; font-weight: 600; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download PDF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="max-width: 1280px; margin: 0 auto; padding: 144px 40px 48px">
+    <div style="position: relative; overflow: hidden; border-radius: 40px; background: #121214; border: 1px solid #26262B; padding: clamp(32px, 6vw, 80px)">
+      <div aria-hidden="true" style="position: absolute; width: 520px; height: 520px; right: -160px; top: -200px; border-radius: 50%; background: radial-gradient(circle, rgba(200,245,90,.28), rgba(200,245,90,0) 65%); animation: float 9s ease-in-out infinite"></div>
+      <div aria-hidden="true" style="position: absolute; width: 420px; height: 420px; left: -180px; bottom: -220px; border-radius: 50%; background: radial-gradient(circle, rgba(142,168,255,.18), rgba(142,168,255,0) 65%); animation: float 11s ease-in-out infinite reverse"></div>
+      <div style="position: relative; display: flex; flex-wrap: wrap; gap: 56px; align-items: stretch">
+        <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column">
+          <p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font: 500 13px 'JetBrains Mono', monospace; color: #C8F55A; letter-spacing: .08em"><span style="width: 8px; height: 8px; border-radius: 50%; background: #C8F55A; animation: pulse 1.6s ease-in-out infinite"></span>OPEN TO NEW ROLES</p>
+          <h2 style="margin: 24px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(48px, 6.4vw, 92px); line-height: .95; letter-spacing: -0.045em">Let's build something <span style="color: #C8F55A">intelligent.</span></h2>
+          <p style="margin: 28px 0 0; max-width: 460px; color: #A8A6A0; font-size: 18px; line-height: 1.55">Hiring for backend or GenAI roles, or have an agent, chatbot or voicebot to build? My inbox is open, and I usually reply within a day.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; padding-top: 40px">
+            <a href="mailto:ponnapuvvulasaiprasad@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 30px; border-radius: 999px; background: #C8F55A; color: #0E0E10; font-weight: 600; font-size: 16px; text-decoration: none">Say hello <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="#resume" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 999px; border: 1px solid #3A3A40; color: #F2F0EB; font-weight: 500; text-decoration: none">View resume</a>
+          </div>
+        </div>
+        <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; justify-content: center; border-bottom: 1px solid #2A2A30">
+          <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #2A2A30">
+            <a class="crow" href="mailto:ponnapuvvulasaiprasad@gmail.com" style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 18px; padding: 22px 0; text-decoration: none; color: #F2F0EB">
+              <span aria-hidden="true" style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #1C1C21; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+              <span style="min-width: 0"><span style="display: block; font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">EMAIL</span><span style="display: block; margin-top: 4px; font-size: 18px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">ponnapuvvulasaiprasad@gmail.com</span></span>
+              <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="margin-left: auto; flex: none"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+            <button type="button" id="copy-email" style="flex: none; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #3A3A40; background: transparent; color: #F2F0EB; font: 500 13px Inter, sans-serif; cursor: pointer">Copy</button>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #2A2A30">
+            <a class="crow" href="tel:+917337435397" style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 18px; padding: 22px 0; text-decoration: none; color: #F2F0EB">
+              <span aria-hidden="true" style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #1C1C21; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></span>
+              <span style="min-width: 0"><span style="display: block; font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">PHONE</span><span style="display: block; margin-top: 4px; font-size: 18px; font-weight: 500">+91 73374 35397</span></span>
+              <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="margin-left: auto; flex: none"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #2A2A30">
+            <a class="crow" target="_blank" rel="noopener" href="https://www.linkedin.com/in/sai-prasad-p-033057244" style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 18px; padding: 22px 0; text-decoration: none; color: #F2F0EB">
+              <span aria-hidden="true" style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #1C1C21; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7"/></svg></span>
+              <span style="min-width: 0"><span style="display: block; font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">LINKEDIN</span><span style="display: block; margin-top: 4px; font-size: 18px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">in/sai-prasad-p-033057244</span></span>
+              <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="margin-left: auto; flex: none"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #2A2A30">
+            <a class="crow" target="_blank" rel="noopener" href="https://github.com/Husky1711" style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 18px; padding: 22px 0; text-decoration: none; color: #F2F0EB">
+              <span aria-hidden="true" style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #1C1C21; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span>
+              <span style="min-width: 0"><span style="display: block; font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">GITHUB</span><span style="display: block; margin-top: 4px; font-size: 18px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">github.com/Husky1711</span></span>
+              <svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="margin-left: auto; flex: none"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <div style="display: flex; align-items: center; gap: 18px; padding: 22px 0; border-top: 1px solid #2A2A30">
+            <span aria-hidden="true" style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #1C1C21; border: 1px solid #2E2E35; display: flex; align-items: center; justify-content: center; color: #C8F55A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <span><span style="display: block; font: 500 12px 'JetBrains Mono', monospace; color: #8A8883; letter-spacing: .08em">BASED IN</span><span style="display: block; margin-top: 4px; font-size: 18px; font-weight: 500">Hyderabad, India · Hybrid / On-site</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-top: 40px; color: #8A8883; font-size: 14px">
+      <p style="margin: 0">© 2026 Sai Prasad Ponnapuvvula · Built with FastAPI-grade care</p>
+      <a href="#top" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: #C9C7C1; text-decoration: none">Back to top <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    </footer>
+  </section>
+
+  <div id="modal" hidden>
+    <div role="dialog" aria-modal="true" aria-labelledby="m-title" style="position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box">
+      <button type="button" data-action="close" aria-label="Close preview" style="position: absolute; inset: 0; border: 0; padding: 0; background: rgba(8,8,10,.78); backdrop-filter: blur(10px); cursor: zoom-out; animation: fadeIn .3s ease both"></button>
+      <div style="position: relative; width: min(100%, 980px); max-height: calc(100vh - 48px); display: flex; flex-direction: column; border-radius: 28px; background: #141417; border: 1px solid #2E2E35; box-shadow: 0 40px 120px rgba(0,0,0,.6); overflow: hidden; animation: popIn .45s cubic-bezier(.2,.9,.25,1.05) both">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 20px 18px 28px; border-bottom: 1px solid #26262B">
+          <div style="min-width: 0">
+            <p style="margin: 0; font: 500 12px 'JetBrains Mono', monospace; color: #C8F55A" id="m-kicker"></p>
+            <h3 style="margin: 4px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis" id="m-title"></h3>
+          </div>
+          <button type="button" data-action="close" aria-label="Close" style="flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #3A3A40; background: transparent; color: #F2F0EB; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div style="flex: 1; min-height: 0; overflow: auto; padding: 28px; background: #0E0E10; display: flex; flex-direction: column; align-items: center; gap: 20px">
+          <div class="only-resume" style="display:contents">
+            <img src="assets/resume-page-1.png" alt="Resume page 1" style="width: 100%; max-width: 760px; border-radius: 8px; background: #fff; display: block; animation: popIn .5s .08s cubic-bezier(.2,.9,.25,1) both">
+            <img src="assets/resume-page-2.png" alt="Resume page 2" style="width: 100%; max-width: 760px; border-radius: 8px; background: #fff; display: block; animation: popIn .5s .16s cubic-bezier(.2,.9,.25,1) both">
+          </div>
+          <div class="only-cert" style="display:contents">
+            <img id="m-img" src="" alt="">
+          </div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 20px; border-top: 1px solid #26262B">
+          <div class="only-cert" style="display:contents">
+            <div style="display: flex; align-items: center; gap: 8px">
+              <button type="button" data-action="prev" aria-label="Previous certificate" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #3A3A40; background: transparent; color: #F2F0EB; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+              <span style="font: 500 13px 'JetBrains Mono', monospace; color: #A8A6A0; min-width: 56px; text-align: center" id="m-counter"></span>
+              <button type="button" data-action="next" aria-label="Next certificate" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #3A3A40; background: transparent; color: #F2F0EB; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+            </div>
+            <a id="m-verify" href="#" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #C8F55A; color: #0E0E10; font-weight: 600; text-decoration: none">Verify credential <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+          <div class="only-resume" style="display:contents">
+            <p style="margin: 0; color: #A8A6A0; font-size: 14px">Sai_Prasad_Ponnapuvvula_Resume.pdf · 2 pages</p>
+            <a href="assets/Sai_Prasad_Ponnapuvvula_Resume.pdf" download="Sai_Prasad_Ponnapuvvula_Resume.pdf" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #C8F55A; color: #0E0E10; font-weight: 600; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download PDF</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const CERTS=[{"g": "anthropic", "badge": true, "title": "Claude Certified Developer \u2014 Foundations", "issuer": "Anthropic", "date": "Oct 2026", "img": "assets/badge-developer.png", "verify": "https://www.credly.com/badges/ebfe47a4-294c-4d07-b960-90fc9012056b"}, {"g": "anthropic", "badge": true, "title": "Claude Certified Associate \u2014 Foundations", "issuer": "Anthropic", "date": "Sep 2026", "img": "assets/badge-associate.png", "verify": "https://www.credly.com/badges/92b9a383-5b25-4087-a515-21b014baf707"}, {"g": "anthropic", "title": "Claude 101", "issuer": "Anthropic Academy", "date": "Jun 2026", "img": "assets/cert-claude101.jpg", "verify": "https://verify.skilljar.com/c/7ic2cordrd6x"}, {"g": "anthropic", "title": "AI Fluency: Framework & Foundations", "issuer": "Anthropic Academy", "date": "Jun 2026", "img": "assets/cert-aifluency.jpg", "verify": "https://verify.skilljar.com/c/cahvk4gumsfa"}, {"g": "ibm", "title": "Build Multimodal Generative AI Applications", "issuer": "IBM \u00b7 Coursera", "date": "Oct 2025", "img": "assets/cert-multimodal.jpg", "verify": "https://coursera.org/verify/GO8QU67LI6IZ"}, {"g": "ibm", "title": "Advanced RAG with Vector Databases and Retrievers", "issuer": "IBM \u00b7 Coursera", "date": "Oct 2025", "img": "assets/cert-advrag.jpg", "verify": "https://coursera.org/verify/Q2YIS2K1PXLM"}, {"g": "ibm", "title": "Vector Databases for RAG: An Introduction", "issuer": "IBM \u00b7 Coursera", "date": "Oct 2025", "img": "assets/cert-vecdb.jpg", "verify": "https://coursera.org/verify/J01LA1W0XVPU"}, {"g": "ibm", "title": "Build RAG Applications: Get Started", "issuer": "IBM \u00b7 Coursera", "date": "Oct 2025", "img": "assets/cert-buildrag.jpg", "verify": "https://coursera.org/verify/HWUBEHQQPIB5"}, {"g": "ibm", "title": "Develop Generative AI Applications: Get Started", "issuer": "IBM \u00b7 Coursera", "date": "Oct 2025", "img": "assets/cert-genai.jpg", "verify": "https://coursera.org/verify/ZJ83F81XPPO3"}, {"g": "hr", "title": "Angular (Basic)", "issuer": "HackerRank", "date": "Feb 2024", "img": "assets/cert-angular.jpg", "verify": "https://www.hackerrank.com/certificates/5d6577a8a086"}];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('.pill').forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.group,v=b.dataset.val;
+ $$('.pill[data-group="'+g+'"]').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
+ (g==='proj'?$$('.card[data-kind]'):$$('.cert')).forEach(el=>{const k=g==='proj'?el.dataset.kind:el.dataset.group;el.classList.toggle('hide',v!=='all'&&k!==v)})}));
+const modal=$('#modal');let idx=0,mode=null,last=null;
+function show(m){$$('.only-resume').forEach(e=>e.style.display=m==='resume'?'contents':'none');$$('.only-cert').forEach(e=>e.style.display=m==='cert'?'contents':'none')}
+function renderCert(){const c=CERTS[idx];const im=$('#m-img');im.style.animation='none';im.offsetHeight;im.style.animation='';im.src=c.img;im.alt=c.title;
+ im.style.width=c.badge?'min(100%,420px)':'100%';im.style.maxWidth=c.badge?'420px':'900px';
+ $('#m-title').textContent=c.title;$('#m-kicker').textContent=(c.issuer+' · '+c.date).toUpperCase();$('#m-counter').textContent=(idx+1)+' / '+CERTS.length;$('#m-verify').href=c.verify}
+function open(m,i){last=document.activeElement;mode=m;show(m);if(m==='cert'){idx=i;renderCert()}else{$('#m-title').textContent='Sai Prasad Ponnapuvvula — Resume';$('#m-kicker').textContent='RESUME · PDF'}
+ modal.hidden=false;modal.classList.remove('closing');document.body.classList.add('lock');modal.querySelector('[aria-label="Close"]').focus()}
+function close(){modal.classList.add('closing');setTimeout(()=>{modal.hidden=true;modal.classList.remove('closing');document.body.classList.remove('lock');last&&last.focus()},240)}
+$$('[data-cert]').forEach(b=>b.addEventListener('click',()=>open('cert',+b.dataset.cert)));
+$$('[data-action="resume"]').forEach(b=>b.addEventListener('click',()=>open('resume')));
+modal.addEventListener('click',e=>{const a=e.target.closest('[data-action]');if(!a)return;const t=a.dataset.action;
+ if(t==='close')close();if(t==='prev'){idx=(idx-1+CERTS.length)%CERTS.length;renderCert()}if(t==='next'){idx=(idx+1)%CERTS.length;renderCert()}});
+document.addEventListener('keydown',e=>{if(modal.hidden)return;if(e.key==='Escape')close();if(mode==='cert'&&e.key==='ArrowRight'){idx=(idx+1)%CERTS.length;renderCert()}if(mode==='cert'&&e.key==='ArrowLeft'){idx=(idx-1+CERTS.length)%CERTS.length;renderCert()}});
+$('#copy-email').addEventListener('click',e=>{navigator.clipboard&&navigator.clipboard.writeText('ponnapuvvulasaiprasad@gmail.com');e.currentTarget.textContent='Copied ✓';setTimeout(()=>e.currentTarget&&($('#copy-email').textContent='Copy'),1800)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.opacity=1;e.target.style.transform='none';io.unobserve(e.target)}}),{threshold:.12});
+$$('section > *:not(#top)').forEach(el=>{el.style.opacity=0;el.style.transform='translateY(32px)';el.style.transition='opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)';io.observe(el)});
+</script>
+</body>
+</html>
